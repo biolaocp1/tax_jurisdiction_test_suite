@@ -1,0 +1,18 @@
+{
+  "actual_tax_engine_exercised": false,
+  "actual_jurisdiction_rules_loaded": false,
+  "evidence_mode": "controlled_multi_jurisdiction_tax_fixture",
+  "scenarios_generated": 4000,
+  "unique_jurisdiction_stacks": 60,
+  "hard_invariant_violations": 779,
+  "metamorphic_violations": 0,
+  "suspicious_flags": 886,
+  "manual_verification_clusters": 23,
+  "suspicion_signal_counts": {
+    "duplicate_component": 779,
+    "effective_rate_above_documented_stack": 14,
+    "local_cap_allocation_order": 70,
+    "excess_threshold_discontinuity": 23
+  },
+  "tests_passed": 17
+}
